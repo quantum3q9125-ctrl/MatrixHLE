@@ -186,7 +186,7 @@ jobs:
         CMAKE: ${{ github.workspace }}/vendor/cmake/bin/cmake
     - uses: actions/upload-artifact@v4
       with:
-        name: touchHLE_Android_AArch64
+        name: touchHLE_Android
         path: touchHLE.apk
 
   build-win:
